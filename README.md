@@ -1,31 +1,30 @@
-# 青い森703系 for MTR4
+[English](README.md) | [日本語](README.ja.md)
 
-Minecraft Transit Railway 4 (MTR4) 向け、青い森鉄道703系（モーリー仕様）の車両リソースパックです。
-Blenderでモデリングし、OBJ + MTL + アトラステクスチャ1枚で構成しています。
+# Aoimori Railway 703 Series for MTR4
 
-Aoimori Railway 703 series train resource pack for Minecraft Transit Railway 4, modeled in Blender (OBJ + MTL + single atlas texture).
+A vehicle resource pack of the Aoimori Railway 703 series (Mouri livery) for Minecraft Transit Railway 4 (MTR4).
+Modeled in Blender, consisting of an OBJ model, an MTL file, and a single atlas texture.
 
-## 使い方 / Installation
+## Installation
 
-1. `dist/aoimori703-pack-v8.zip` を `.minecraft/resourcepacks` に入れる
-2. ゲーム内でリソースパックを有効化する
-3. MTRのダッシュボード「車両基地」で車庫線を選び、「青い森703系」を選択する
+1. Put `dist/aoimori703-pack-v8.zip` into `.minecraft/resourcepacks`.
+2. Enable the resource pack in game.
+3. In the MTR dashboard (Depots tab), select a siding and choose "青い森703系" (Aoimori 703 series).
 
-## 現在の状態 / Status
+## Status
 
-- 車体・前面・側面（モーリー配置）の表示確認済み（Forge 1.20.1 + MTR4）
-- 床・出入口は未設定のため乗車はまだできません
-- ドア開閉・内装は未実装
+- Body, front, and sides (with Mouri characters) verified in game (Forge 1.20.1 + MTR4).
+- No floor or doorways yet, so boarding is not possible for now.
+- Doors and interior are not implemented yet.
 
-## 開発メモ / Notes
+## Development Notes
 
-MTR4でOBJ車両を作るときの落とし穴：
+A pitfall when making OBJ vehicles for MTR4:
 
-- モデルを `mtr:aoimori703.obj` のように直下に置くと、MTLの解決で名前空間が落ちて `minecraft:aoimori703.mtl` を探しに行き、MTLが読まれず紫テクスチャになります。`mtr:aoimori703/aoimori703.obj` のようにサブフォルダに置く必要があります。
-- Kdの色も `map_Kd` の画像も、MTLが読めて初めて効きます。
-- `flipTextureV` は `true`。
+- If the model is placed at the root like `mtr:aoimori703.obj`, the namespace is dropped when resolving the MTL file, so MTR looks for `minecraft:aoimori703.mtl`. The MTL is then never loaded and the vehicle renders with missing (purple) textures. Put the model in a subfolder, e.g. `mtr:aoimori703/aoimori703.obj`.
+- Both the Kd colors and the `map_Kd` texture only take effect once the MTL is loaded.
+- `flipTextureV` must be `true`.
 
-## ライセンス / License
+## License
 
-ファンメイド作品です。青い森鉄道およびモーリーの権利は各権利者に帰属します。
-Fan-made work. All rights to Aoimori Railway and Mouri belong to their respective owners.
+This is a fan-made work. All rights to Aoimori Railway and Mouri belong to their respective owners.
