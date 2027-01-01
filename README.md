@@ -7,15 +7,16 @@ Modeled in Blender, consisting of an OBJ model, an MTL file, and a single atlas 
 
 ## Installation
 
-1. Put `dist/aoimori703-pack-v57.zip` into `.minecraft/resourcepacks`.
+1. Put `dist/aoimori703-pack-v59.zip` into `.minecraft/resourcepacks`.
 2. Enable the resource pack in game.
 - Boarding verified at platform tracks (red). Depot tracks (yellow) do not open doors, so boarding is not possible there
 
 ## Status
 
 - Display verified: front, rear, and both sides (Forge 1.20.1 + MTR4)
-- Interior added in v57: box seats, long seats, priority seats, hanging straps, door panels
-- Door opening/closing animation is not implemented yet. Boarding and walking through the interior with v57 are not yet verified.
+- Interior: box seats, long seats, priority seats, hanging straps, door panels
+- Two-car formation verified in v59: select "青い森703系（1両目）" then "青い森703系（2両目）" for the siding. Walking between cars and to the car ends verified without falling.
+- Door opening/closing animation is not implemented yet.
 
 ## Development Notes
 
